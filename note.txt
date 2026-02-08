@@ -1,0 +1,29 @@
+>>>backend from free code camp 
+>>backendis like the brain behind the website 
+>it handle authentication and user data 
+>stroing and retrieving the info (database)
+>basically backend refers to sending right response to right req 
+
+>>>>>
+>4 basic thing in the backend 
+>1.a programming language 
+>this is the base of the perticular backend like python,java,javascript >we will use js 
+>2.a data base 
+>it is like space for storing the data that can be used in production 
+>more common are mongodb(no sql),mysql,postgres (sql),sqlite
+>the sql one are more structured means hum apne data ko row and coloumn ke formate me save krte hain but it require the perticular way so its more complex than no sql 
+>and the no sql are the one where we can store our data in the document form or other forms it is more flexible the form of the data can be key value pairs and graphs and document  
+>3. a run time environment 
+>a run time environemt is like hidden engine which helps to run your js code out side of the browser on our local machine 
+>js is liketext we need a thing to interpreter it through something where node comes to  helps 
+>4. a framework
+> a framework helps to build the complex servers faster basically a toolkit so we dont have to write all the backend from scratch hide complex and low-level stuff which we dont need to worry about 
+>there are multiple like js have express python has django flask java has springboot ,php have larvel 
+
+>the analogy of the backend 
+>first we will use a programming lang like we are using the js where we will write our code and instruction
+>then we will use 1 engine that runs the code 
+>then we will use express.js is prebuilt toolkit we can do without it but a framework helps alot 
+>then a database to store the data 
+>this analogy makes the backend server to handle req and send response 
+>means we have to make all this analogy to handle api
